@@ -228,3 +228,14 @@ timeline
       1–2 minggu : Pantau akaun baharu yang meniru ; Ulang report jika perlu ; Simpan semua perkembangan
 ```
 
+### Maklumat Tambahan: Hasil Penyelidikan Mendalam
+
+Sebagai tambahan kepada analisis di atas, penyelidikan mendalam turut dijalankan ke atas ciri-ciri akaun mencurigakan secara umum dan kaedah untuk menilai ketulenan akaun. Ciri ‘About This Account’ yang diperkenalkan Instagram membolehkan pengguna melihat tarikh akaun dicipta, negara operasi, jumlah pertukaran nama pengguna, akaun lain yang berkongsi pengikut serta iklan aktif【117689934929855†L47-L53】. Akaun yang sah biasanya telah wujud untuk beberapa bulan atau tahun dan jarang menukar nama pengguna【676472466583553†L208-L226】.
+Tanda-tanda bahawa sesebuah akaun mungkin palsu atau berniat jahat termasuk:
+- nama pengguna diubah suai (sedikit berbeza daripada nama asal), profil tidak lengkap atau bio kosong;
+- komen dan DM spam tanpa kaitan yang cuba menipu pengguna【676472466583553†L208-L226】;
+- nisbah pengikut dan mengikut yang luar biasa, dengan bilangan mengikuti yang tinggi dan pengikut yang sedikit;
+- penggunaan imej profil yang dicuri, yang boleh disemak melalui carian imej terbalik.
+Sumber rasmi Instagram menekankan agar pengguna memperlahankan tindak balas, menyemak kesahihan mesej, dan tidak berkongsi maklumat peribadi atau kewangan apabila menerima mesej mendesak【462678553627248†screenshot】. Mesej yang mahu memindahkan perbualan ke platform lain atau menjanjikan pulangan lumayan dengan segera adalah tanda scam.
+Langkah-langkah tambahan untuk keselamatan termasuk melaporkan akaun melalui menu tiga titik dan memilih kategori yang sesuai (Harassment/Bullying atau Impersonation)【676472466583553†L229-L245】, serta menggunakan fungsi sekatan (block atau restrict) untuk menghadkan interaksi. Melaporkan melalui portal aduan rasmi (MCMC/CFM) dan, jika perlu, membuat laporan polis adalah kaedah susulan yang disyorkan.
+Dengan menambah maklumat ini, laporan memberikan panduan menyeluruh tentang bagaimana untuk menilai akaun yang mencurigakan dan melindungi diri daripada gangguan atau scam dalam talian.
